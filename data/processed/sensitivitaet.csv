@@ -1,0 +1,10 @@
+veraenderter_parameter,szenario,parameterwert,mittelwert_bewerbungen,median_bewerbungen,theoretischer_erwartungswert,histogramm
+p_interview,Intervieweinladung,0.03,143.3566,98.0,141.28728414442702,reports/figures/sensitivity/p_interview_0p0300.png
+p_interview,Intervieweinladung,0.054,78.6693,55.0,78.49293563579278,reports/figures/sensitivity/p_interview_0p0540.png
+p_interview,Intervieweinladung,0.08,52.8856,37.0,52.982731554160125,reports/figures/sensitivity/p_interview_0p0800.png
+p_offer_nach_interview,Angebot nach Interview,0.15,137.772,97.0,135.666802333469,reports/figures/sensitivity/p_offer_nach_interview_0p1500.png
+p_offer_nach_interview,Angebot nach Interview,0.2592592593,78.9446,54.0,78.49293562345818,reports/figures/sensitivity/p_offer_nach_interview_0p2593.png
+p_offer_nach_interview,Angebot nach Interview,0.35,57.6139,40.5,58.14291528577243,reports/figures/sensitivity/p_offer_nach_interview_0p3500.png
+p_accept,Annahme eines Angebots,0.7,101.7967,71.5,102.04081632653063,reports/figures/sensitivity/p_accept_0p7000.png
+p_accept,Annahme eines Angebots,0.91,79.5897,56.0,78.49293563579278,reports/figures/sensitivity/p_accept_0p9100.png
+p_accept,Annahme eines Angebots,0.98,74.1114,52.0,72.88629737609331,reports/figures/sensitivity/p_accept_0p9800.png

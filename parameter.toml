@@ -1,0 +1,16 @@
+[simulation]
+n_simulationen = 10000
+seed = 42
+
+[wahrscheinlichkeiten]
+# SmartRecruiters 2025, Deutschland
+p_interview = 0.054
+p_offer_pro_bewerbung = 0.014
+p_accept = 0.91
+# Abgeleitet: p_offer_pro_bewerbung / p_interview
+p_offer_nach_interview = 0.25925925925925924
+
+[sensitivitaet]
+p_interview = [0.03, 0.054, 0.08]
+p_offer_nach_interview = [0.15, 0.2592592593, 0.35]
+p_accept = [0.70, 0.91, 0.98]

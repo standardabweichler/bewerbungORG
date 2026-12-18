@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bewerbungsprozess-simulation"
+version = "0.1.0"
+description = "Reproduzierbare Monte-Carlo-Simulation eines Bewerbungsprozesses"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = ["matplotlib==3.10.7"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+
+[tool.setuptools]
+packages = ["bewerbungsmodell"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
